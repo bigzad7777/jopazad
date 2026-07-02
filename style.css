@@ -1,0 +1,213 @@
+:root {
+    --dark: #19191B;
+    --gray: #696871;
+    --purple: #076f92;
+    --red: red;
+}
+
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+body {
+    font-family: DM Sans, sans-serif;
+}
+.header77 {
+    padding-block: 35px;
+
+}
+[class*="_container"]
+{
+    max-width: 1069px;
+    background-color: rgb(255, 255, 255);
+    margin-inline: auto;
+
+}
+.header_nav {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+.header_list {
+    display: flex;
+    gap: 49px;
+}
+ul {
+    list-style: none;
+}
+.header_list-link {
+    font-weight: 600;
+    font-size: 17px;
+    letter-spacing: -0.47px;
+    color: var(--dark)
+    transition: color 0.3s
+}
+.header_list-link.active {
+   border-bottom: 2px solid var(--purple);
+   padding-bottom: 10px ;
+}
+a {
+    text-decoration: none;
+}
+.header_list-link:hover{
+    color: var(--purple);
+}
+.header_button,.hero_buttons {
+    font-weight: 700;
+    font-size: 17px;
+    letter-spacing: -0.55px;
+    color: white;
+    padding: 19px 59px;
+    background-color: red;
+    border-radius: 10px;
+    transition:  0.3s;
+}
+.header_button:hover,.hero_buttons:hover {
+    opacity: 90%;
+    color: var(--gray);
+}
+.hero {
+    padding: 70px;
+}
+.hero_cont {
+    position: relative;
+}
+.hero_image {
+    position: absolute;
+    top: -5px;
+    right: -0.5px;
+    margin-top: 220px;
+    transform: translate(-200px,0);
+}
+.hero_title {
+    letter-spacing: -2.5px;
+    font-weight: 700;
+    font-size: 80px;
+    line-height: 70px;
+}
+.hero_task {
+    font-family: "Mulish", sans-serif;
+    font-size: 20px;
+    letter-spacing: -0.63px;
+    line-height: 30px;
+    color: var(--gray);
+    margin-top: 30px;
+}
+.hero_buttons {
+    margin-top: 50px;
+    display: flex;
+    gap: 40px;
+    background: rgb(255, 255, 255);
+    color: black;
+}
+.hero_scroll {
+    width: 60px;
+    height: 60px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border: ipx solid white;
+    border-radius: 100px;
+    translate: (-200px,0);
+    
+}
+.hero_content {
+    max-width: 423px;
+    padding-block: 92px;
+}
+
+
+.complanes {
+    padding-block: -100px;
+}
+.complanes_list {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    translate:(100px,300px);
+}
+.complanes_company {
+    translate:(100px,300px);
+}
+/* Общий контейнер для карточек */
+.features_wrapper {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 40px;
+  flex-wrap: wrap;
+  padding: 40px 0;
+}
+
+/* Базовая карточка */
+.feature-card {
+  display: flex;
+  align-items: center;
+  width: 48%;
+  min-width: 300px;
+}
+
+/* Картинка */
+.features_image {
+  width: 100%;
+  height: auto;
+  display: block;
+  flex-shrink: 0; /* Чтобы картинка не сжималась */
+}
+
+/* Блок с текстом */
+.feature-content {
+  padding: 0 20px;
+  text-align: left;
+  font-family: "Mulish", sans-serif;
+  font-size: 20px;
+  letter-spacing: -0.63px;
+  line-height: 30px;
+  color: var(--gray);
+  margin-top: 30px;
+}
+
+/* --- ЛОГИКА РАЗМЕЩЕНИЯ ТЕКСТА --- */
+
+/* Карточка 1: текст справа (по умолчанию порядок не меняем) */
+.feature-text-right img {
+  order: 1;
+}
+.feature-text-right .feature-content {
+  order: 2;
+}
+
+/* Карточка 2: текст слева (меняем порядок) */
+.feature-text-left img {
+  order: 2;
+}
+.feature-text-left .feature-content {
+  order: 1;
+}
+
+/* Стили для заголовков и кнопок */
+.feature_title {
+  margin: 0 0 10px 0;
+  font-size: 24px;
+}
+
+.feature_desk {
+  margin: 0 0 15px 0;
+  color: #555;
+}
+
+.feature_link {
+  display: inline-block;
+  text-decoration: none;
+  color: white;
+  background-color: #ff0000;
+  padding: 10px 20px;
+}
+.feature_title {
+    letter-spacing: -2.5px;
+    font-weight: 700;
+    font-size: 80px;
+    line-height: 70px;
+}
